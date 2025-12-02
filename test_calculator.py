@@ -1,5 +1,5 @@
 import unittest
-from calculator import add, subtract, multiply, divide
+from calculator import add, subtract, multiply, divide, square
  
 class TestCalculator(unittest.TestCase):
  
@@ -23,6 +23,11 @@ class TestCalculator(unittest.TestCase):
         self.assertAlmostEqual(divide(7, 2), 3.5)
         with self.assertRaises(ValueError):
             divide(5, 0)
- 
+
+    def test_square(self):
+        self.assertEqual(square(5), 25)
+        self.assertEqual(square(-5), 25)
+        self.assertEqual(square(0), 0)
+
 if __name__ == '__main__':
     unittest.main()

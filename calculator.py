@@ -19,10 +19,15 @@ def divide(a, b):
     if b == 0:
         raise ValueError("Cannot divide by zero")
     return a / b
- 
+
+def square(a):
+    """Square a number"""
+    return a * a
+
 if __name__ == "__main__":
     print("Calculator Module")
     print(f"5 + 3 = {add(5, 3)}")
     print(f"5 - 3 = {subtract(5, 3)}")
     print(f"5 * 3 = {multiply(5, 3)}")
     print(f"6 / 3 = {divide(6, 3)}")
+    print(f"5^2 = {square(5)}")
